@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroTech Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%234caf50' d='M50 0 C30 40 40 60 50 100 C60 60 70 40 50 0z' /%3E%3C/svg%3E">
+
+    <style>
+        :root {
+            --color-primary: #4CAF50;
+            --color-secondary: #03A9F4;
+            --color-dark: #121212;
+            --color-light: #E0E0E0;
+            --color-text: #F5F5F5;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--color-dark);
+            color: var(--color-text);
+        }
+        .btn-primary {
+            background-color: var(--color-primary);
+            color: var(--color-dark);
+            font-weight: 600;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 15px rgba(76, 175, 80, 0.4);
+        }
+        .card {
+            background-color: #1e1e1e;
+            border-radius: 1rem;
+            padding: 2rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="bg-gray-900 shadow-md py-4 px-6 fixed w-full z-50">
+        <nav class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-3xl font-bold text-primary">AgroTech</a>
+            <div class="space-x-6 hidden md:flex">
+                <a href="#sprint1" class="hover:text-primary transition duration-300">Sprint 1</a>
+                <a href="#sprint2" class="hover:text-primary transition duration-300">Sprint 2</a>
+                <a href="#sprint3" class="hover:text-primary transition duration-300">Sprint 3</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-20">
+
+        <section id="sprint1" class="py-24">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Sprint 1: Gestión de Usuarios</h2>
+                <p class="text-gray-400 mb-12 max-w-2xl mx-auto">Desarrollo del sistema de registro, autenticación y la funcionalidad multiusuario con roles.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+                    <div class="card">
+                        <h3 class="text-3xl font-bold mb-4 text-primary">RF1: Registro</h3>
+                        <p class="text-gray-300 mb-6">Crea una cuenta para tu finca.</p>
+                        <form class="space-y-4">
+                            <input type="text" placeholder="Nombre de la Finca" class="w-full p-3 rounded-lg bg-gray-700 text-white border border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary">
+                            <input type="email" placeholder="Correo Electrónico" class="w-full p-3 rounded-lg bg-gray-700 text-white border border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary">
+                            <input type="password" placeholder="Contraseña Segura" class="w-full p-3 rounded-lg bg-gray-700 text-white border border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary">
+                            <button class="w-full btn-primary mt-4">Registrarse</button>
+                        </form>
+                    </div>
+                    <div class="card">
+                        <h3 class="text-3xl font-bold mb-4 text-secondary">RF1: Iniciar Sesión</h3>
+                        <p class="text-gray-300 mb-6">Accede a tu dashboard.</p>
+                        <form class="space-y-4">
+                            <input type="email" placeholder="Correo Electrónico" class="w-full p-3 rounded-lg bg-gray-700 text-white border border-gray-600 focus:outline-none focus:ring-2 focus:ring-secondary">
+                            <input type="password" placeholder="Contraseña" class="w-full p-3 rounded-lg bg-gray-700 text-white border border-gray-600 focus:outline-none focus:ring-2 focus:ring-secondary">
+                            <button class="w-full btn-primary mt-4">Iniciar Sesión</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3 class="text-3xl font-bold mb-4 text-primary">RF6: Roles de Usuario</h3>
+                    <p class="text-gray-300 mb-8">El cliente puede tener múltiples usuarios con roles distintos.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="card p-6 text-left">
+                            <h4 class="text-2xl font-bold mb-2">Administrador 👨‍💼</h4>
+                            <p class="text-gray-400">Controla la configuración de la finca y gestiona a otros usuarios.</p>
+                        </div>
+                        <div class="card p-6 text-left">
+                            <h4 class="text-2xl font-bold mb-2">Técnico 👨‍🔧</h4>
+                            <p class="text-gray-400">Accede a los datos de los sensores y realiza mantenimiento.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sprint2" class="py-24 bg-gray-800">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Sprint 2: Datos en Tiempo Real</h2>
+                <p class="text-gray-400 mb-12 max-w-2xl mx-auto">Gestión de sensores, visualización de métricas en un dashboard y generación de alertas.</p>
+
+                <div class="card mb-16">
+                    <h3 class="text-3xl font-bold mb-4 text-primary">RF2: Sensores IoT</h3>
+                    <p class="text-gray-300 mb-6">Interfaz para administrar tus dispositivos.</p>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-sm text-left text-gray-400">
+                            <thead class="text-xs uppercase bg-gray-700 text-gray-300">
+                                <tr>
+                                    <th scope="col" class="py-3 px-6">ID</th>
+                                    <th scope="col" class="py-3 px-6">Tipo</th>
+                                    <th scope="col" class="py-3 px-6">Ubicación</th>
+                                    <th scope="col" class="py-3 px-6 text-center">Estado</th>
+                                    <th scope="col" class="py-3 px-6 text-center">Acciones</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="bg-gray-700/50 hover:bg-gray-600 transition-colors">
+                                    <td class="py-4 px-6 font-medium text-white">IOT-001</td>
+                                    <td class="py-4 px-6">Humedad</td>
+                                    <td class="py-4 px-6">Parcela Sur</td>
+                                    <td class="py-4 px-6 text-center"><span class="bg-green-600/50 text-green-300 px-3 py-1 rounded-full text-xs">Activo</span></td>
+                                    <td class="py-4 px-6 text-center"><button class="text-blue-400 hover:text-blue-200">Editar</button> <button class="text-red-400 hover:text-red-200 ml-4">Eliminar</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="card mb-16">
+                    <h3 class="text-3xl font-bold mb-4 text-secondary">RF3: Dashboard en Vivo</h3>
+                    <p class="text-gray-300 mb-6">Consulta las métricas clave de tus parcelas.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="p-6 rounded-lg bg-gray-700 text-center">
+                            <div class="text-lg text-gray-400">Temperatura</div>
+                            <div id="temp-data" class="text-4xl font-bold text-green-400 mt-2">24.5°C</div>
+                        </div>
+                        <div class="p-6 rounded-lg bg-gray-700 text-center">
+                            <div class="text-lg text-gray-400">Humedad</div>
+                            <div id="hum-data" class="text-4xl font-bold text-blue-400 mt-2">65%</div>
+                        </div>
+                        <div class="p-6 rounded-lg bg-gray-700 text-center">
+                            <div class="text-lg text-gray-400">pH del Suelo</div>
+                            <div id="ph-data" class="text-4xl font-bold text-yellow-400 mt-2">6.8</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3 class="text-3xl font-bold mb-4 text-primary">RF4: Generación de Alertas</h3>
+                    <p class="text-gray-300 mb-6">Simulación de una alerta automática que se activa cuando un valor es crítico.</p>
+                    <button onclick="triggerAlert()" class="btn-primary">Simular Alerta Crítica</button>
+                    <div id="alert-box" class="mt-8 p-4 rounded-lg bg-red-800 text-red-200 border border-red-600 hidden">
+                        <h4 class="font-bold text-xl mb-2">¡Alerta Activada!</h4>
+                        <p>Notificación enviada a tu correo electrónico. La humedad en la Parcela Sur está fuera del rango normal (12%).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sprint3" class="py-24">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Sprint 3: Reportes Históricos</h2>
+                <p class="text-gray-400 mb-12 max-w-2xl mx-auto">Generación de reportes PDF/Excel con lecturas filtradas por fecha.</p>
+                <div class="card max-w-2xl mx-auto">
+                    <h3 class="text-3xl font-bold mb-4 text-primary">RF5: Generar Reportes</h3>
+                    <div class="flex flex-col md:flex-row gap-4 mb-6">
+                        <input type="date" class="w-full p-3 rounded-lg bg-gray-700 text-gray-300 border border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary">
+                        <input type="date" class="w-full p-3 rounded-lg bg-gray-700 text-gray-300 border border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="btn-primary">Generar PDF</button>
+                        <button class="btn-primary bg-blue-600 hover:bg-blue-700">Generar Excel</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-center py-8 text-gray-400 border-t border-gray-700">
+        <p>&copy; 2025 AgroTech Solutions. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        function triggerAlert() {
+            const alertBox = document.getElementById('alert-box');
+            alertBox.classList.remove('hidden');
+            alertBox.style.animation = 'fadeIn 0.5s ease-in-out forwards';
+            setTimeout(() => {
+                alertBox.classList.add('hidden');
+            }, 5000);
+        }
+
+        function updateData() {
+            document.getElementById('temp-data').innerText = (20 + Math.random() * 5).toFixed(1) + '°C';
+            document.getElementById('hum-data').innerText = (55 + Math.random() * 15).toFixed(0) + '%';
+            document.getElementById('ph-data').innerText = (6.0 + Math.random() * 1).toFixed(1);
+        }
+        setInterval(updateData, 3000);
+    </script>
+</body>
+</html>
